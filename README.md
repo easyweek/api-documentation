@@ -9,7 +9,7 @@ The current EasyWeek API reference, webhooks and installation guides are on **[d
 The EasyWeek Public API v2 (`https://my.easyweek.io/api/public/v2`) as an OpenAPI 3 file and a Postman collection, built from the endpoint pages of developers.easyweek.io:
 
 - [openapi/easyweek-public-api.yaml](openapi/easyweek-public-api.yaml) (also as [JSON](openapi/easyweek-public-api.json)): 47 operations for locations, services, staff, time slots, bookings, customers, goods, POS orders and gift voucher templates
-- [postman/EasyWeek-Public-API.postman_collection.json](postman/EasyWeek-Public-API.postman_collection.json): every request with an example body and an example answer
+- [postman/EasyWeek-Public-API.postman_collection.json](postman/EasyWeek-Public-API.postman_collection.json): every request with an example body and an example answer, also in the public Postman workspace [EasyWeek Public API](https://www.postman.com/easyweekapi-3992377/easyweek-public-api/overview)
 
 To try it, create an API key in your EasyWeek account under Settings, Developers, API keys. In Postman, import the collection and fill the collection variables `apiKey` (the key) and `workspace` (your workspace slug). Every request sends `Authorization: Bearer <key>` and `Workspace: <slug>`.
 
