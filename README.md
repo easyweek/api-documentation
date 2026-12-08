@@ -31,4 +31,5 @@ EASYWEEK_API_BASE=<base URL> EASYWEEK_API_KEY=<key> EASYWEEK_WORKSPACE=<slug> py
 - [easyweek/booking-widget-react](https://github.com/easyweek/booking-widget-react): React and Next.js
 - [easyweek/easyweek-mcp](https://github.com/easyweek/easyweek-mcp): the EasyWeek MCP server for Claude, ChatGPT and Cursor
 - [easyweek/n8n-nodes-easyweek](https://github.com/easyweek/n8n-nodes-easyweek): n8n nodes for bookings, clients and free time slots, on [npm](https://www.npmjs.com/package/n8n-nodes-easyweek)
+- [easyweek/zapier-easyweek](https://github.com/easyweek/zapier-easyweek): the Zapier integration (triggers on bookings, status changes, sales and reviews; actions for bookings, clients and reviews), on [Zapier](https://zapier.com/apps/easyweek/integrations)
 - [easyweek/agent-skills](https://github.com/easyweek/agent-skills): skills for coding agents
