@@ -2,7 +2,7 @@
 
 The current EasyWeek API reference, webhooks and installation guides are on **[developers.easyweek.io](https://developers.easyweek.io)**.
 
-[EasyWeek](https://easyweek.io/business) is online booking and business management software for service businesses: salons, barbershops, clinics, studios, schools and rentals. Developers connect it to their own systems through the API, [webhooks](https://easyweek.io/business/features/webhooks), Zapier, Make and n8n.
+[EasyWeek](https://easyweek.io/business) is online booking and business management software for service businesses: salons, barbershops, clinics, studios, schools and rentals. Developers connect it to their own systems through the API, [webhooks](https://easyweek.io/business/features/webhooks), [Zapier](https://zapier.com/apps/easyweek/integrations), [Make](https://www.make.com/integrations/easyweek) and [n8n](https://github.com/easyweek/n8n-nodes-easyweek).
 
 ## OpenAPI file and Postman collection
 
@@ -30,4 +30,5 @@ EASYWEEK_API_BASE=<base URL> EASYWEEK_API_KEY=<key> EASYWEEK_WORKSPACE=<slug> py
 - [easyweek/widget-example-integration](https://github.com/easyweek/widget-example-integration): add online booking to any website
 - [easyweek/booking-widget-react](https://github.com/easyweek/booking-widget-react): React and Next.js
 - [easyweek/easyweek-mcp](https://github.com/easyweek/easyweek-mcp): the EasyWeek MCP server for Claude, ChatGPT and Cursor
+- [easyweek/n8n-nodes-easyweek](https://github.com/easyweek/n8n-nodes-easyweek): n8n nodes for bookings, clients and free time slots, on [npm](https://www.npmjs.com/package/n8n-nodes-easyweek)
 - [easyweek/agent-skills](https://github.com/easyweek/agent-skills): skills for coding agents
